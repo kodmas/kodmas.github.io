@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://kodmas.github.io./sitemap.xml
+Sitemap: https://kodmas.github.io/sitemap.xml
