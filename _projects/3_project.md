@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Doomed Deadlock  
+title: Doomed Deadlock
 description: Game Programming Term Project
 img: assets/img/dd/dd.png
 importance: 1
@@ -15,7 +15,7 @@ category: course
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-6 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/dd/snapshot1.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid path="assets/img/dd/snapshot1.png" title="example image" class="img-fluid rounded z-depth-1" %}
     </div>
     <div class="col-sm-6 mt-3 mt-md-0">
         {% include figure.liquid path="assets/img/dd/snapshot2.png" title="example image" class="img-fluid rounded z-depth-1" %}
@@ -24,6 +24,3 @@ category: course
 <div class="caption">
     Snapshots from our game.
 </div>
-
-
-

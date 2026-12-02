@@ -2,9 +2,7 @@ Hi, I'm Jui-Chao (Jerry). I recently graduated from [National Taiwan Univiersity
 
 I am interested in diffusion models, alignment problem and multimodal learning. My goal is to develop solutions to steer agents to generate precise and preferred response. My previous research includes test-time alignment on diffusion models, agent system optimization and collaborative filtering.
 
-
-
-<!-- 
+<!--
 Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](http://reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
 
 Put your address / P.O. box / other info right below your picture. You can also disable any these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
